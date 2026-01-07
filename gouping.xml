@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ACME Test Suite" parallel="false">
+	<!--
+	<groups>
+		<run>
+			<include name="Master"/>
+		</run>
+	</groups>
+	
+	<listeners>
+		
+		<listener class-name="utilities.ExtentReportManager"/>
+		<listener class-name="utilities.AllureReportManager"/>
+	</listeners>
+	-->	
+	
+	<listeners>
+		<listener class-name="utilities.ExtentReportManager"/>
+	</listeners>
+	
+	<parameter name="os" value="windows"></parameter>
+	<parameter name="browser" value="chrome"></parameter>
+	
+  		<test thread-count="5" name="Master Tests">
+   			 <classes>
+
+		
+			 <class name="testCases.TC001_LoginPageTest" />
+			 <class name="testCases.TC002_DashboardPageTest"/>
+			 <class name="testCases.TC003_InvoiceActivityTest"/>
+			 <class name="testCases.TC004_GeneralInvoiceTest"/>
+	
+			<!--  
+		   		 <class name="testCases.TC_AllTest"/>
+		      	 <class name="testCases.TC00_LoginDDT"/>
+		      	 
+		      	 
+		     <class name="testCases.TC001_LoginPageTest" />
+			 <class name="testCases.TC002_DashboardPageTest"/>
+			 <class name="testCases.TC003_InvoiceActivityTest"/>
+			 <class name="testCases.TC004_GeneralInvoiceTest"/>
+			 <class name="testCases.TC005_WorkCenterPageTest"/>
+			 <class name="testCases.TC006_InvoiceInquiryPageTest"/>
+			 <class name="testCases.TC007_ReRunInvoicePageTest"/>
+			 <class name="testCases.TC008_CustomerSetupPageTest"/>
+		      	 -->
+		      	 
+		 
+		    </classes>
+    
+  		</test> <!-- Test -->
+</suite> <!-- Suite -->
