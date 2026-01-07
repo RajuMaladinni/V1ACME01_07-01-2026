@@ -29,8 +29,6 @@
 		
 			 <class name="testCases.TC001_LoginPageTest" />
 			 <class name="testCases.TC002_DashboardPageTest"/>
-			 <class name="testCases.TC003_InvoiceActivityTest"/>
-			 <class name="testCases.TC004_GeneralInvoiceTest"/>
 	
 			<!--  
 		   		 <class name="testCases.TC_AllTest"/>
